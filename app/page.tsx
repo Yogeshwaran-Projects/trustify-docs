@@ -28,9 +28,9 @@ export default function TeamDocs() {
         {/* Hero Section */}
         <section className="mb-20">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight mb-8">
-            It's not another Fiverr.
+            It's not another Fiverr or Social media for developers.
             <br />
-            <span className="text-neutral-500">It's payment infrastructure.</span>
+            <span className="text-neutral-500">It's payment infrastructure. which can intergrate with any platforms or apps</span>
           </h1>
 
           <p className="text-xl text-neutral-400 leading-relaxed mb-8 max-w-3xl">
